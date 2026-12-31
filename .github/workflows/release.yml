@@ -195,7 +195,7 @@ jobs:
           specs = [
               ("windows", ["rc-windows"], "windows-latest"),
               ("macos_arm64", ["rc-macos-arm64", "rc-macos"], "macos-26"),
-              ("macos_x86_64", ["rc-macos-x86_64", "rc-macos"], "macos-26"),
+              ("macos_x86_64", ["rc-macos-x86_64", "rc-macos"], "macos-26-intel"),
               ("ios", ["rc-ios"], "macos-26-intel"),
           ]
           summary = []
